@@ -1,0 +1,51 @@
+id: mbh-pandava-sons-001
+prompt: Name a son of one of the five Pandavas
+scope: vyasa
+answers:
+  - entity: abhimanyu
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: ghatotkacha
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: iravan
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: babruvahana
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: prativindhya
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: sutasoma
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shrutakarma
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shatanika
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shrutasena
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: yaudheya
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: sarvaga
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: niramitra
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: suhotra
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+rejects:
+  - match: Parikshit
+    reason: "Parikshit is Arjuna's grandson"
+  - match: Barbarika
+    reason: "Barbarika is from later tradition, not Vyasa's Mahabharata"
+  - match: Karna
+    reason: "Karna is the Pandavas' elder brother"
+status: draft

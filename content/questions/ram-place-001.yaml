@@ -1,0 +1,74 @@
+id: ram-place-001
+prompt: 'Name a place from the Ramayan: a city, forest, hill or lake'
+scope: valmiki
+answers:
+  - entity: ayodhya
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: lanka
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: ashoka-vatika
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: mithila
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kishkindha
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: panchavati
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: chitrakuta
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: dandaka
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: rishyamuka
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: pampa
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: nandigrama
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: janasthana
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: mainaka
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: prayaga
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: shringaverapura
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: mahendra
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: trikuta
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: siddhashrama
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: madhuvana
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: nikumbhila
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: prasravana
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: suvela
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: vishala
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+status: draft

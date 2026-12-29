@@ -1,0 +1,89 @@
+id: mbh-place-001
+prompt: 'Name a place from the Mahabharat: a city, kingdom or forest'
+scope: vyasa
+answers:
+  - entity: hastinapura
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: kurukshetra
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: indraprastha
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: dvaraka
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: mathura
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: panchala
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: khandava
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: magadha
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: gandhara
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: kashi
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: matsya
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: ekachakra
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: varanavata
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: kampilya
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: manipura
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: naimisha
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: anga
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: chedi
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: vidarbha
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: pushkara
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: kamyaka
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: dvaitavana
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: prabhasa
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: girivraja
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: khandavaprastha
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: upaplavya
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: ahichchhatra
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: mahishmati
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+status: draft

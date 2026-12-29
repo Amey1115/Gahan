@@ -1,0 +1,93 @@
+id: mbh-kaurava-side-001
+prompt: Name a warrior who fought on the Kaurava side at Kurukshetra
+scope: vyasa
+answers:
+  - entity: duryodhana
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: dushasana
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: bhishma
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: drona
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: karna
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shakuni
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: ashvatthama
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: kripa
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: jayadratha
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shalya
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: kritavarma
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: bhagadatta
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: bhurishrava
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: vikarna
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: susharma
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: vrishasena
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: somadatta
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: bahlika
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: alambusha
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: uluka
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: sudakshina
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: vinda
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: anuvinda
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: brihadbala
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shrutayudha
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: alayudha
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: vivimsati
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+rejects:
+  - match: Yuyutsu
+    reason: Yuyutsu crossed over to the Pandavas before the battle began
+  - match: Balarama
+    reason: Balarama took no side in the war
+  - match: Vidura
+    reason: Vidura did not fight in the war
+status: draft

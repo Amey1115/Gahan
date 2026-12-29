@@ -1,0 +1,98 @@
+id: mbh-rishi-001
+prompt: Name a rishi from the Mahabharat
+scope: vyasa
+answers:
+  - entity: vyasa
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: narada
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: durvasa
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: parashurama
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: parashara
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: vasishtha
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: vishvamitra
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: bharadvaja
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: agastya
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: dhaumya
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: markandeya
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: vaishampayana
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: kindama
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: kanva
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: jamadagni
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: astika
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: ashtavakra
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: dadhichi
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: lomasha
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: mandavya
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: uttanka
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: galava
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shaunaka
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: maitreya
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shamika
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shringi
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: chyavana
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: sanatsujata
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: brihadashva
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: mankanaka
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: baka-dalbhya
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+status: draft

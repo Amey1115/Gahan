@@ -1,0 +1,80 @@
+id: ram-vanara-001
+prompt: Name a vanara from the Ramayan
+scope: valmiki
+answers:
+  - entity: hanuman
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: sugriva
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: vali
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: angada
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: nala
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: nila
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: tara
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: sushena
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: ruma
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kesari
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: gandhamadana
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: gavaksha
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: mainda
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: dvivida
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: gaja
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: gavaya
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: sharabha
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: panasa
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: vinata-vanara
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: shatabali
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kumuda
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: dadhimukha
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+rejects:
+  - match: Jambavan
+    reason: Jambavan is a bear (riksha), not a vanara
+  - match: Jamvant
+    reason: Jambavan is a bear (riksha), not a vanara
+  - match: Jatayu
+    reason: Jatayu is a vulture, not a vanara
+  - match: Sampati
+    reason: Sampati is a vulture, not a vanara
+status: draft

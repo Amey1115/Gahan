@@ -1,0 +1,77 @@
+id: ram-women-001
+prompt: Name a woman or female being from the Ramayan
+scope: valmiki
+answers:
+  - entity: sita
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kaikeyi
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kausalya
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: sumitra
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: urmila
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: manthara
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: surpanakha
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: mandodari
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: shabari
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: ahalya
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: tara
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: tataka
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: trijata
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: anasuya
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: mandavi
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: shrutakirti
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: surasa
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: simhika
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: ruma
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: svayamprabha
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: sarama
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: anala
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: dhanyamalini
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: hema
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+status: draft
