@@ -1,0 +1,19 @@
+{
+  "name": "@gahan/validate",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  },
+  "dependencies": {
+    "@gahan/engine": "workspace:*",
+    "@gahan/schema": "workspace:*",
+    "yaml": "^2.9.1"
+  }
+}

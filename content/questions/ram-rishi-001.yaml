@@ -1,0 +1,71 @@
+id: ram-rishi-001
+prompt: Name a rishi from the Ramayan
+scope: valmiki
+answers:
+  - entity: vishvamitra
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: vasishtha
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: valmiki
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: agastya
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: bharadvaja
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: gautama
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: parashurama
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: atri
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: rishyasringa
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: matanga
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kapila
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: sutikshna
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: sharabhanga
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: shatananda
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: jabali
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: vamadeva
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: chyavana
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: vibhandaka
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: mandakarni
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: richika
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: bhrigu
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+rejects:
+  - match: Janaka
+    reason: Janaka is the king of Mithila, not listed here as a rishi
+status: draft

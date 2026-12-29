@@ -1,0 +1,100 @@
+id: mbh-pandava-side-001
+prompt: Name someone on the Pandava side at Kurukshetra
+scope: vyasa
+answers:
+  - entity: yudhishthira
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: bhima
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: arjuna
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: nakula
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: sahadeva
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: krishna
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: abhimanyu
+    tier: 1
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: ghatotkacha
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: drupada
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: dhrishtadyumna
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shikhandi
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: virata
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: satyaki
+    tier: 2
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: uttara-prince
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: iravan
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: yuyutsu
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: kuntibhoja
+    tier: 3
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: chekitana
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: dhrishtaketu
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: yudhamanyu
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: uttamaujas
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shveta
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: prativindhya
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: sutasoma
+    tier: 4
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shankha
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: satyajit
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shatanika
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shrutakarma
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: shrutasena
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+  - entity: purujit
+    tier: 5
+    sources: [{ text: vyasa-mahabharata, ref: TODO }]
+rejects:
+  - match: Balarama
+    reason: Balarama took no side in the war
+  - match: Vidura
+    reason: Vidura did not fight in the war
+status: draft

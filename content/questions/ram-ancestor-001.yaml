@@ -1,0 +1,104 @@
+id: ram-ancestor-001
+prompt: Name an ancestor of Ram in the Ikshvaku line
+scope: valmiki
+answers:
+  - entity: dasharatha
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: raghu
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: ikshvaku
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: bhagiratha
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: dilipa
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: aja
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: sagara
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: manu
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: trishanku
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: mandhata
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kakutstha
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: anshuman
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: asamanja
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: ambarisha
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: nahusha
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: yayati
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: prithu
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kashyapa
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: marichi
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: vivasvan
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: nabhaga
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: anaranya
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kukshi
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: vikukshi
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: dhundhumara
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: yuvanashva
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: asita
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: agnivarna
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: shighraga
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: maru
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: susandhi
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: dhruvasandhi
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+rejects:
+  - match: Janaka
+    reason: "Janaka is Sita's father, from the line of Mithila"
+status: draft

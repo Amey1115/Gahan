@@ -1,0 +1,98 @@
+id: ram-rakshasa-001
+prompt: Name a rakshasa or rakshasi from the Ramayan
+scope: valmiki
+answers:
+  - entity: ravana
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kumbhakarna
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: vibhishana
+    tier: 1
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: indrajit
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: surpanakha
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: maricha
+    tier: 2
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: khara
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: dushana
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: tataka
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: akshayakumara
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: trijata
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: subahu
+    tier: 3
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: prahasta
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: atikaya
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: trishiras
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: viradha
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kabandha
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: malyavan
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: simhika
+    tier: 4
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: akampana
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: dhumraksha
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: devantaka
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: narantaka
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: mahodara
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: mahaparshva
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: kumbha
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: nikumbha
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: virupaksha
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: makaraksha
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: vajradamshtra
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+  - entity: jambumali
+    tier: 5
+    sources: [{ text: valmiki-ramayana, ref: TODO }]
+status: draft
